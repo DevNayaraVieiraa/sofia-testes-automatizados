@@ -1,0 +1,13 @@
+{
+  "usuario_valido": {
+    "email": "teste@exemplo.com",
+    "senha": "senha123",
+    "nome": "Usuário Teste"
+  },
+  "candidato_teste": {
+    "nome": "João Silva Teste",
+    "email": "joao.teste@exemplo.com",
+    "telefone": "(11) 99999-9999",
+    "cargo": "Desenvolvedor Frontend"
+  }
+}

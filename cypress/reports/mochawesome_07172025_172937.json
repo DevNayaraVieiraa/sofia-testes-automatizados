@@ -1,0 +1,133 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 0,
+    "pending": 0,
+    "failures": 2,
+    "start": "2025-07-17T20:28:34.649Z",
+    "end": "2025-07-17T20:29:37.934Z",
+    "duration": 63285,
+    "testsRegistered": 2,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "e94ae22a-cd23-4873-9147-604740e2ab6a",
+      "title": "",
+      "fullFile": "cypress\\e2e\\teste-pdf-curriculo.cy.js",
+      "file": "cypress\\e2e\\teste-pdf-curriculo.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "5036f14d-d30f-490f-8869-2c579f6c47d4",
+          "title": "HU #4684: Melhorias na exportação de currículo",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Deve fazer login e acessar a página de currículos",
+              "fullTitle": "HU #4684: Melhorias na exportação de currículo Deve fazer login e acessar a página de currículos",
+              "timedOut": null,
+              "duration": 10159,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "// Insere o e-mail e senha. Substitua 'seu_email_aqui' e 'sua_senha_aqui'\n// pelas credenciais de um usuário válido para testes.\ncy.get('input[name=\"email\"]').type('seu_email_aqui');\ncy.get('input[name=\"password\"]').type('sua_senha_aqui');\n// Clica no botão de login.\ncy.get('button[type=\"submit\"]').click();\n// O Cypress aguarda a navegação para a próxima página.\n// Verifique se a URL mudou para a página de currículos ou se um\n// elemento da nova página está visível.\ncy.url().should('include', '/curriculos'); // Substitua '/curriculos' pelo caminho real\ncy.contains('h1', 'Banco de Currículos').should('be.visible'); // Substitua pelo texto do título da página",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 10000ms: Expected to find element: `input[name=\"email\"]`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 10000ms: Expected to find element: `input[name=\"email\"]`, but never found it.\n    at Context.eval (webpack://sofia-testes-automatizados/./cypress/e2e/teste-pdf-curriculo.cy.js:12:7)",
+                "diff": null
+              },
+              "uuid": "0a39417d-b22f-4937-895b-4e718312e7e2",
+              "parentUUID": "5036f14d-d30f-490f-8869-2c579f6c47d4",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve clicar no botão de exportar para PDF",
+              "fullTitle": "HU #4684: Melhorias na exportação de currículo Deve clicar no botão de exportar para PDF",
+              "timedOut": null,
+              "duration": 10518,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "// Faz o login novamente, pois o Cypress \"limpa\" o estado após cada teste.\ncy.visit('https://dev-sofia.cloud.gpnet.com.br/');\ncy.get('input[name=\"email\"]').type('seu_email_aqui');\ncy.get('input[name=\"password\"]').type('sua_senha_aqui');\ncy.get('button[type=\"submit\"]').click();\n// Navega para a página de currículos.\ncy.url().should('include', '/curriculos');\n// Agora, procura e clica no botão para exportar o PDF.\n// O seletor 'button[aria-label=\"Exportar para PDF\"]' é apenas um exemplo.\n// Você precisa inspecionar o elemento na página para encontrar o seletor correto\n// do botão que exporta o currículo. Pode ser uma classe, um ID, etc.\ncy.get('button[aria-label=\"Exportar para PDF\"]').first().click();\n// Adiciona uma pequena espera para a ação de download iniciar.\ncy.wait(2000);\n// Opcional: Verifica se a janela de download foi aberta (o que geralmente não\n// é capturado pelo Cypress). O comando acima já é suficiente para testar\n// a funcionalidade de clique.",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 10000ms: Expected to find element: `input[name=\"email\"]`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 10000ms: Expected to find element: `input[name=\"email\"]`, but never found it.\n    at Context.eval (webpack://sofia-testes-automatizados/./cypress/e2e/teste-pdf-curriculo.cy.js:30:7)",
+                "diff": null
+              },
+              "uuid": "7b031bf6-3fe0-4f3f-92be-c28c12ec7b36",
+              "parentUUID": "5036f14d-d30f-490f-8869-2c579f6c47d4",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "0a39417d-b22f-4937-895b-4e718312e7e2",
+            "7b031bf6-3fe0-4f3f-92be-c28c12ec7b36"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 20677,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true,
+        "timestamp": "mmddyyyy_HHMMss"
+      },
+      "version": "6.2.0"
+    }
+  }
+}

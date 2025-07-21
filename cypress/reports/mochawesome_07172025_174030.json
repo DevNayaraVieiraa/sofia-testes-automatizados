@@ -1,0 +1,133 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 0,
+    "pending": 0,
+    "failures": 2,
+    "start": "2025-07-17T20:38:59.999Z",
+    "end": "2025-07-17T20:40:30.120Z",
+    "duration": 90121,
+    "testsRegistered": 2,
+    "passPercent": 0,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "0d718d65-6cc5-4f16-aae2-7a1d61464e9b",
+      "title": "",
+      "fullFile": "cypress\\e2e\\teste-pdf-curriculo.cy.js",
+      "file": "cypress\\e2e\\teste-pdf-curriculo.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "4829f9d0-7ee6-4deb-be91-fa523db13ed4",
+          "title": "HU #4684: Melhorias na exportação de currículo",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Deve fazer login e acessar a página de currículos",
+              "fullTitle": "HU #4684: Melhorias na exportação de currículo Deve fazer login e acessar a página de currículos",
+              "timedOut": null,
+              "duration": 13162,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "// Tenta encontrar o campo usando o atributo 'placeholder'.\ncy.get('[placeholder=\"E-mail\"]').type('nayara.vieira@gpnet.com.br');\ncy.get('[placeholder=\"Senha\"]').type('Ujvitaqe1!');\n// Clica no botão de login.\ncy.get('button[type=\"submit\"]').click();\ncy.url().should('include', '/curriculos');\ncy.contains('h1', 'Banco de Currículos').should('be.visible');",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 10000ms: Expected to find element: `[placeholder=\"E-mail\"]`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 10000ms: Expected to find element: `[placeholder=\"E-mail\"]`, but never found it.\n    at Context.eval (webpack://sofia-testes-automatizados/./cypress/e2e/teste-pdf-curriculo.cy.js:10:7)",
+                "diff": null
+              },
+              "uuid": "4d61e702-4c13-4f62-96ee-5b290dad1ee3",
+              "parentUUID": "4829f9d0-7ee6-4deb-be91-fa523db13ed4",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve clicar no botão de exportar para PDF",
+              "fullTitle": "HU #4684: Melhorias na exportação de currículo Deve clicar no botão de exportar para PDF",
+              "timedOut": null,
+              "duration": 16513,
+              "state": "failed",
+              "speed": null,
+              "pass": false,
+              "fail": true,
+              "pending": false,
+              "context": null,
+              "code": "// Faz o login novamente para o segundo teste.\ncy.visit('https://dev-sofia.cloud.gpnet.com.br/');\ncy.wait(3000);\ncy.get('[placeholder=\"E-mail\"]').type('nayara.vieira@gpnet.com.br');\ncy.get('[placeholder=\"Senha\"]').type('Ujvitaqe1!');\ncy.get('button[type=\"submit\"]').click();\ncy.url().should('include', '/curriculos');\n// O seletor para o botão de PDF pode precisar de ajustes se ele não for único.\ncy.get('button[aria-label=\"Exportar para PDF\"]').first().click();\ncy.wait(2000);",
+              "err": {
+                "message": "AssertionError: Timed out retrying after 10000ms: Expected to find element: `[placeholder=\"E-mail\"]`, but never found it.",
+                "estack": "AssertionError: Timed out retrying after 10000ms: Expected to find element: `[placeholder=\"E-mail\"]`, but never found it.\n    at Context.eval (webpack://sofia-testes-automatizados/./cypress/e2e/teste-pdf-curriculo.cy.js:24:7)",
+                "diff": null
+              },
+              "uuid": "d48b9b18-e1b9-4d22-8868-2e2697f74675",
+              "parentUUID": "4829f9d0-7ee6-4deb-be91-fa523db13ed4",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [],
+          "failures": [
+            "4d61e702-4c13-4f62-96ee-5b290dad1ee3",
+            "d48b9b18-e1b9-4d22-8868-2e2697f74675"
+          ],
+          "pending": [],
+          "skipped": [],
+          "duration": 29675,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true,
+        "timestamp": "mmddyyyy_HHMMss"
+      },
+      "version": "6.2.0"
+    }
+  }
+}

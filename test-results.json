@@ -1,0 +1,116 @@
+{
+  "config": {
+    "configFile": "C:\\Users\\Nayara\\sofia-testes-automatizados\\playwright.config.js",
+    "rootDir": "C:/Users/Nayara/sofia-testes-automatizados/tests",
+    "forbidOnly": false,
+    "fullyParallel": false,
+    "globalSetup": null,
+    "globalTeardown": null,
+    "globalTimeout": 0,
+    "grep": {},
+    "grepInvert": null,
+    "maxFailures": 0,
+    "metadata": {},
+    "preserveOutput": "always",
+    "reporter": [
+      [
+        "html",
+        null
+      ],
+      [
+        "list",
+        null
+      ],
+      [
+        "json",
+        {
+          "outputFile": "test-results.json"
+        }
+      ]
+    ],
+    "reportSlowTests": {
+      "max": 5,
+      "threshold": 300000
+    },
+    "quiet": false,
+    "projects": [
+      {
+        "outputDir": "C:/Users/Nayara/sofia-testes-automatizados/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "modules",
+        "name": "modules",
+        "testDir": "C:/Users/Nayara/sofia-testes-automatizados/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "tests/modules/**/*.spec.js"
+        ],
+        "timeout": 120000
+      },
+      {
+        "outputDir": "C:/Users/Nayara/sofia-testes-automatizados/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "user-stories",
+        "name": "user-stories",
+        "testDir": "C:/Users/Nayara/sofia-testes-automatizados/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "tests/tests/user-stories/**/*.spec.js"
+        ],
+        "timeout": 120000
+      },
+      {
+        "outputDir": "C:/Users/Nayara/sofia-testes-automatizados/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "regression",
+        "name": "regression",
+        "testDir": "C:/Users/Nayara/sofia-testes-automatizados/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "tests/hu-*.spec.js"
+        ],
+        "timeout": 120000
+      },
+      {
+        "outputDir": "C:/Users/Nayara/sofia-testes-automatizados/test-results",
+        "repeatEach": 1,
+        "retries": 1,
+        "metadata": {},
+        "id": "auth",
+        "name": "auth",
+        "testDir": "C:/Users/Nayara/sofia-testes-automatizados/tests",
+        "testIgnore": [],
+        "testMatch": [
+          "tests/modules/auth/**/*.spec.js"
+        ],
+        "timeout": 120000
+      }
+    ],
+    "shard": null,
+    "updateSnapshots": "missing",
+    "updateSourceMethod": "patch",
+    "version": "1.54.1",
+    "workers": 2,
+    "webServer": null
+  },
+  "suites": [],
+  "errors": [
+    {
+      "message": "Error: No tests found",
+      "stack": "Error: No tests found"
+    }
+  ],
+  "stats": {
+    "startTime": "2025-07-21T22:06:14.841Z",
+    "duration": 8.272000000000048,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  }
+}

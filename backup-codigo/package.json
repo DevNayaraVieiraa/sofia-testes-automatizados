@@ -1,0 +1,47 @@
+{
+  "name": "sofia-test-automation",
+  "version": "1.0.0",
+  "description": "Testes automatizados para o sistema Sofia - GPNet",
+  "main": "index.js",
+  "scripts": {
+    "test": "playwright test",
+    "test:headed": "playwright test --headed",
+    "test:debug": "playwright test --debug",
+    "test:ui": "playwright test --ui",
+    
+    "test:modules": "playwright test --project=modules",
+    "test:modules:headed": "playwright test --project=modules --headed",
+    "test:curriculos": "playwright test tests/modules/curriculos --headed",
+    "test:vagas": "playwright test tests/modules/vagas --headed",
+    "test:candidatos": "playwright test tests/modules/candidatos --headed",
+    
+    "test:hu": "playwright test --project=user-stories",
+    "test:hu:headed": "playwright test --project=user-stories --headed",
+    "test:regression": "playwright test --project=regression",
+    
+    "test:smoke": "playwright test --grep '@smoke'",
+    "test:critical": "playwright test --grep '@critical'",
+    "test:specific": "playwright test --grep",
+    
+    "test:parallel": "playwright test --workers=4",
+    "test:serial": "playwright test --workers=1",
+    
+    "generate:report": "playwright show-report",
+    "setup": "npm install && npx playwright install",
+    "setup:ci": "npx playwright install --with-deps",
+    "clean": "rm -rf test-results && rm -rf playwright-report && rm -rf downloads",
+    
+    "dev:create-module": "node scripts/create-module.js",
+    "dev:migrate-hu": "node scripts/migrate-hu.js"
+  },
+  "keywords": ["playwright", "automation", "testing", "sofia", "gpnet"],
+  "author": "Nayara Vieira",
+  "license": "ISC",
+  "dependencies": {
+    "@playwright/test": "^1.45.3",
+    "pdf-parse": "^1.1.1"
+  },
+  "devDependencies": {
+    "fs-extra": "^11.1.1"
+  }
+}

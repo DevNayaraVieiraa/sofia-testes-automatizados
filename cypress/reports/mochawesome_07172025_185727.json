@@ -1,0 +1,125 @@
+{
+  "stats": {
+    "suites": 1,
+    "tests": 2,
+    "passes": 2,
+    "pending": 0,
+    "failures": 0,
+    "start": "2025-07-17T21:57:22.133Z",
+    "end": "2025-07-17T21:57:27.098Z",
+    "duration": 4965,
+    "testsRegistered": 2,
+    "passPercent": 100,
+    "pendingPercent": 0,
+    "other": 0,
+    "hasOther": false,
+    "skipped": 0,
+    "hasSkipped": false
+  },
+  "results": [
+    {
+      "uuid": "ad663453-8858-400f-8426-26a7e98e1c63",
+      "title": "",
+      "fullFile": "cypress\\e2e\\login-basico.cy.js",
+      "file": "cypress\\e2e\\login-basico.cy.js",
+      "beforeHooks": [],
+      "afterHooks": [],
+      "tests": [],
+      "suites": [
+        {
+          "uuid": "69402533-83cf-4db6-9946-ad71d52fb6db",
+          "title": "SofIA - Testes Básicos",
+          "fullFile": "",
+          "file": "",
+          "beforeHooks": [],
+          "afterHooks": [],
+          "tests": [
+            {
+              "title": "Deve carregar a página inicial",
+              "fullTitle": "SofIA - Testes Básicos Deve carregar a página inicial",
+              "timedOut": null,
+              "duration": 4316,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Verificar se a página carregou\ncy.get('body').should('be.visible');\n// Verificar se tem algum elemento de login\ncy.get('input[type=\"email\"], input[type=\"text\"]').should('exist');\n// Aguardar 2 segundos para ver a página\ncy.wait(2000);",
+              "err": {},
+              "uuid": "224f21ce-3f5a-4688-94c1-38c3afdb7a78",
+              "parentUUID": "69402533-83cf-4db6-9946-ad71d52fb6db",
+              "isHook": false,
+              "skipped": false
+            },
+            {
+              "title": "Deve ter campos de login",
+              "fullTitle": "SofIA - Testes Básicos Deve ter campos de login",
+              "timedOut": null,
+              "duration": 618,
+              "state": "passed",
+              "speed": "fast",
+              "pass": true,
+              "fail": false,
+              "pending": false,
+              "context": null,
+              "code": "// Verificar campos básicos de login\ncy.get('input').should('have.length.greaterThan', 0);\n// Capturar screenshot\ncy.screenshot('pagina-login');",
+              "err": {},
+              "uuid": "96d676ba-cd7d-4601-840c-a942c4fd0c52",
+              "parentUUID": "69402533-83cf-4db6-9946-ad71d52fb6db",
+              "isHook": false,
+              "skipped": false
+            }
+          ],
+          "suites": [],
+          "passes": [
+            "224f21ce-3f5a-4688-94c1-38c3afdb7a78",
+            "96d676ba-cd7d-4601-840c-a942c4fd0c52"
+          ],
+          "failures": [],
+          "pending": [],
+          "skipped": [],
+          "duration": 4934,
+          "root": false,
+          "rootEmpty": false,
+          "_timeout": 2000
+        }
+      ],
+      "passes": [],
+      "failures": [],
+      "pending": [],
+      "skipped": [],
+      "duration": 0,
+      "root": true,
+      "rootEmpty": true,
+      "_timeout": 2000
+    }
+  ],
+  "meta": {
+    "mocha": {
+      "version": "7.2.0"
+    },
+    "mochawesome": {
+      "options": {
+        "quiet": false,
+        "reportFilename": "mochawesome",
+        "saveHtml": true,
+        "saveJson": true,
+        "consoleReporter": "spec",
+        "useInlineDiffs": false,
+        "code": true
+      },
+      "version": "7.1.3"
+    },
+    "marge": {
+      "options": {
+        "reportDir": "cypress/reports",
+        "overwrite": false,
+        "html": true,
+        "json": true,
+        "timestamp": "mmddyyyy_HHMMss"
+      },
+      "version": "6.2.0"
+    }
+  }
+}
